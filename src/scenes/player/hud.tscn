@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://crusd7dmrkvdm"]
+
+[ext_resource type="Script" uid="uid://k0qesioq0y1x" path="res://src/scenes/player/hud.gd" id="1_41oy8"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_41oy8")
+
+[node name="CoinLabel" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 25
+text = "Gorros: 0"

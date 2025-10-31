@@ -1,0 +1,44 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1761948346
+export_presets.cfg::TextFile::-1::1761778779::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D::5189300835975763259::1761416707::1761416716::1::::<><><>0<>0<>b4d05462c29d7ae42b5915365bd36d3c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://build/::1761509528
+::res://src/::1761787794
+::res://src/materials/::1761416978
+::res://src/models/::1761786838
+chemise_chemise_color.png::CompressedTexture2D::384227531915319510::1761786745::1761786746::1::::<><><>0<>0<>84b544ff8ff220d068c1b14a85a7228f<>res://.godot/imported/chemise_chemise_color.png-2017ef956b61ad92de3e798e0138a102.s3tc.ctex::
+hat.glb::PackedScene::8601917058595186345::1745233263::1761786838::1::::<><><>0<>0<>dff8d3301177b6a3deff6b7c69ed77e3<>res://.godot/imported/hat.glb-f076563c9607d09661b55a08d64e9833.scn::uid://cichaj1aq505l::::res://src/models/hat_hat_color.png
+hat_hat_color.png::CompressedTexture2D::5338906403845602523::1761786838::1761786838::1::::<><><>0<>0<>1aea8b3ec92a1efe6474a2d4cf729814<>res://.godot/imported/hat_hat_color.png-ba47487c9a6223c88c596421c2e58f9f.s3tc.ctex::
+ninjapr.glb::PackedScene::3176146424190249024::1742992239::1761525467::1::::<><><>0<>0<>30f7be0b4bb5cb2ac9cd9163b134ec3f<>res://.godot/imported/ninjapr.glb-b57ccd938628da97842e0935e4b1bd3a.scn::uid://kfyeedyq626q::::res://src/models/ninjapr_characterw_color.png<>uid://bqo4qxwi8s72u::::res://src/models/ninjapr_eyebrown_color.png<>uid://myjjis5fx38h::::res://src/models/ninjapr_hairtailF_color.png<>uid://byyqcyreh8uv2::::res://src/models/ninjapr_ninjasuit_color.png<>uid://cmjgwoe5ruus8::::res://src/models/ninjapr_short_color.png
+ninjapr_characterw_color.png::CompressedTexture2D::713674891993533522::1761417205::1761525467::1::::<><><>0<>0<>607905bb941262f8ecf5309f1bec08a0<>res://.godot/imported/ninjapr_characterw_color.png-4e2eb0cf308dde329fd8d0d0eb32a030.s3tc.ctex::
+ninjapr_eyebrown_color.png::CompressedTexture2D::3540134078382240202::1761417206::1761525467::1::::<><><>0<>0<>1dbabbfa035ff9f8e25879e62eb88320<>res://.godot/imported/ninjapr_eyebrown_color.png-4213a8d024281e478c21d53996834a6e.s3tc.ctex::
+ninjapr_hairtailF_color.png::CompressedTexture2D::892374164197828001::1761417206::1761525467::1::::<><><>0<>0<>9ddbad8cd28a5bb9c1cb10a4f5346ab9<>res://.godot/imported/ninjapr_hairtailF_color.png-d27b26de9b89d4b4576fff0db3691c9a.s3tc.ctex::
+ninjapr_ninjasuit_color.png::CompressedTexture2D::4121474327589881581::1761417207::1761525467::1::::<><><>0<>0<>44c8f38187f08c66a15770585dc02966<>res://.godot/imported/ninjapr_ninjasuit_color.png-f704d1aed474f2ef72a8d7559c20423e.s3tc.ctex::
+ninjapr_short_color.png::CompressedTexture2D::5634091223144345157::1761417207::1761525467::1::::<><><>0<>0<>9b0c1c39ee7b6b9d4be6b6edc59c060b<>res://.godot/imported/ninjapr_short_color.png-7ab09cf8c9319d995b32b946f3c2d00f.s3tc.ctex::
+ninjassuitmask_ninjasuit_color.png::CompressedTexture2D::2590428505548329539::1761786820::1761786821::1::::<><><>0<>0<>053f8466b88f5dd5cc851287448e86a4<>res://.godot/imported/ninjassuitmask_ninjasuit_color.png-f363304b7ee971143805d1cbf140edf5.s3tc.ctex::
+ninjassuitshoe_ninjasuit_color.png::CompressedTexture2D::3076499701007205432::1761786801::1761786801::1::::<><><>0<>0<>f2f47ed19e7fa0896ce9b778ae90b70e<>res://.godot/imported/ninjassuitshoe_ninjasuit_color.png-5e1410068c21fa56f576bd62927d353e.s3tc.ctex::
+::res://src/models/Tileset_desert/::1761702687
+ColorPalette.png::CompressedTexture2D::3963974149386336067::1668996979::1761525467::1::::<><><>0<>0<>0bbb24f309007095d31171055ab78d2e<>res://.godot/imported/ColorPalette.png-f351ece604f47ce3912507bbf57ff509.s3tc.ctex::
+Tileset.dae::PackedScene::1744281919921744162::1742240598::1761525468::1::::<><><>0<>0<>f9d5fb2c7d0b56e613fa90ae1a97bf69<>res://.godot/imported/Tileset.dae-dbad74b4a3989d1107bfff51ce390eb9.scn::uid://bwqgcs2ugkoa2::::res://src/models/Tileset_desert/ColorPalette.png
+Tileset.fbx::PackedScene::3609725419414916373::1742240578::1761525468::1::::<><><>0<>0<>33b6ea7403bb48175131922fc5f77be6<>res://.godot/imported/Tileset.fbx-231597832cafbe99b8f36c0072471c46.scn::uid://bwqgcs2ugkoa2::::res://src/models/Tileset_desert/ColorPalette.png
+Tileset.gltf::PackedScene::6071518786447572513::1742240715::1761702687::1::::<><><>0<>0<>a8e7ad3c4cf24043f99515346b48fccf<>res://.godot/imported/Tileset.gltf-ecda3d3f434e1ebc3348bfbff228699f.scn::uid://delhbpqeo73qq::::res://src/models/Tileset_desert/Tileset_ColorPalette.png
+Tileset_ColorPalette.png::CompressedTexture2D::7463153198438224256::1761442548::1761702687::1::::<><><>0<>0<>4e967a718df91f1abcc055e18ff58968<>res://.godot/imported/Tileset_ColorPalette.png-c8f185e56af18c9f7f856082496ef4f5.s3tc.ctex::
+::res://src/scenes/::1761509637
+::res://src/scenes/enemies/::1761416788
+::res://src/scenes/items/::1761789515
+coin.tscn::PackedScene::1179417075060703212::1761789435::0::1::::<><><>0<>0<><>::uid://crosh2w2wj37c::::res://src/scripts/coin.gd<>uid://cichaj1aq505l::::res://src/models/hat_hat_color.png<>uid://br3yo8ybgsobd::::res://src/Sounds/Retro PickUp 18.wav
+::res://src/scenes/player/::1761789911
+hud.gd::GDScript::754477453728927731::1761787598::0::1::::<>Control<><>0<>0<><>::
+hud.tscn::PackedScene::6008439213515437286::1761787449::0::1::::<><><>0<>0<><>::uid://k0qesioq0y1x::::res://src/scenes/player/hud.gd
+player.tscn::PackedScene::4212957457848963361::1761789911::0::1::::<><><>0<>0<><>::uid://ctgsdj0wmcfif::::res://src/scripts/player.gd<>uid://kfyeedyq626q::::res://src/models/ninjapr_characterw_color.png<>uid://bqo4qxwi8s72u::::res://src/models/ninjapr_eyebrown_color.png<>uid://myjjis5fx38h::::res://src/models/ninjapr_hairtailF_color.png<>uid://byyqcyreh8uv2::::res://src/models/ninjapr_ninjasuit_color.png<>uid://cmjgwoe5ruus8::::res://src/models/ninjapr_short_color.png<>uid://djewiingfovc3::::res://src/Sounds/Retro Jump Simple B 05.wav
+::res://src/scenes/terreno/::1761789583
+level_01.tscn::PackedScene::2804674942609944675::1761789583::0::1::::<><><>0<>0<><>::uid://b1a118v54hwnh::::res://src/scenes/player/player.tscn<>uid://bwqgcs2ugkoa2::::res://src/models/Tileset_desert/ColorPalette.png<>uid://dt7snb8hh022u::::res://src/scenes/terreno/meshes4.tres<>uid://crusd7dmrkvdm::::res://src/scenes/player/hud.tscn<>uid://q2k3d56jv6cu::::res://src/scenes/items/coin.tscn
+meshes4.tres::MeshLibrary::8560026393352704238::1761785694::0::1::::<><><>0<>0<><>::uid://bwqgcs2ugkoa2::::res://src/models/Tileset_desert/ColorPalette.png
+terrain.tscn::PackedScene::3800995107348837180::1761788988::0::1::::<><><>0<>0<><>::uid://bwqgcs2ugkoa2::::res://src/models/Tileset_desert/ColorPalette.png
+::res://src/scripts/::1761789890
+coin.gd::GDScript::5996059857589414202::1761789631::0::1::::<>Area3D<><>0<>0<><>::
+GameManager.gd::GDScript::3781913457022102084::1761787449::0::1::::<>Node<><>0<>0<><>::
+player.gd::GDScript::6119914438630648825::1761789890::0::1::::<>CharacterBody3D<><>0<>0<><>::
+::res://src/Sounds/::1761787878
+Retro Jump Simple B 05.wav::AudioStreamWAV::7800569655579062516::1759536113::1761787878::1::::<><><>0<>0<>709fb4a6d2b6c82000f55dc93c31c4d9<>res://.godot/imported/Retro Jump Simple B 05.wav-7c4a0da1fe9525ab2e3be6f88c264f35.sample::
+Retro PickUp 18.wav::AudioStreamWAV::3638917581994426861::1759195899::1761787878::1::::<><><>0<>0<>f3e9326ed4ec75e05ca77836c057cf2e<>res://.godot/imported/Retro PickUp 18.wav-60128e5920f6c117f7699b8b18b5976e.sample::
